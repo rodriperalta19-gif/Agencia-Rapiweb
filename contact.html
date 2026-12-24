@@ -1,302 +1,334 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contactá Agencia RapidWeb. WhatsApp, email: rodri.peralta19@gmail.com. San Rafael, Mendoza, Argentina.">
-    <title>Contacto | Agencia RapidWeb - Hablemos de tu Proyecto</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <!--
-    GOOGLE ANALYTICS - Configuración futura
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Agencia RapidWeb - Hablemos de tu Proyecto</title>
+  <meta name="description" content="Contactá a Agencia RapidWeb: formulario, WhatsApp, email y ubicación en San Rafael, Mendoza. Presupuesto gratis en menos de 24 horas." />
+  <meta name="theme-color" content="#050914" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contacto | Agencia RapidWeb" />
+  <meta property="og:description" content="Hablemos de tu proyecto. Presupuesto gratis en menos de 24 horas." />
+  <meta property="og:image" content="logo-rapidweb.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232f7bff'/%3E%3Cpath d='M36 12 20 36h12l-4 16 20-26H36l4-14z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
-    <!-- ========== HEADER ========== -->
-    <header class="header">
-        <div class="container">
-                        <a href="index.html" class="logo">
-                <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M18 2L6 18H16L14 30L26 14H16L18 2Z" fill="url(#gradient)" stroke="url(#gradient)" stroke-width="2" stroke-linejoin="round"/>
-                    <defs>
-                        <linearGradient id="gradient" x1="6" y1="2" x2="26" y2="30" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#0066FF"/>
-                            <stop offset="1" stop-color="#00A3FF"/>
-                        </linearGradient>
-                    </defs>
-                </svg>
-                <span>Agencia <span class="logo-text">RapidWeb</span></span>
-            </a>
-            <nav class="nav-menu">
-                <a href="index.html">Inicio</a>
-                <a href="about.html">Nosotros</a>
-                <a href="services.html#sitios-web">Servicios</a>
-                <a href="portfolio.html">Portafolio</a>
-                <a href="contact.html" class="active">Contacto</a>
-                <div class="nav-cta">
-                    <a href="contact.html" class="btn btn-primary">Cotizar Proyecto Gratis</a>
-                </div>
-            </nav>
-            <button class="mobile-menu-toggle" aria-label="Abrir menú">☰</button>
-        </div>
-    </header>
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Agencia RapidWeb, inicio">
+        <span class="brand__mark">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 2L6 18H16L14 30L26 14H16L18 2Z" fill="#fff"/></svg>
+        </span>
+        <span class="brand__text">
+          <strong>Agencia RapidWeb</strong>
+          <small>Desarrollo web &amp; IA</small>
+        </span>
+      </a>
 
-    <!-- ========== HERO ========== -->
-    <section class="hero" style="padding: 4rem 0;">
-        <div class="container">
-            <div class="hero-content fade-in">
-                <h1 style="font-size: 2.5rem;">Hablemos de tu Proyecto</h1>
-                <p class="hero-subtitle">Estamos listos para convertir tu idea en realidad — con dominio y hosting gratuito</p>
-            </div>
-        </div>
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav__link">Inicio</a>
+        <a href="about.html" class="nav__link">Nosotros</a>
+        <a href="services.html" class="nav__link">Servicios</a>
+        <a href="portfolio.html" class="nav__link">Portafolio</a>
+        <a href="contact.html" class="nav__link is-active">Contacto</a>
+        <a href="contact.html" class="btn btn--primary btn--sm nav__cta">Cotizar proyecto gratis</a>
+      </nav>
+
+      <a href="#formulario" class="btn btn--primary btn--sm header__cta">Cotizar gratis</a>
+
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ PAGE HERO ============ -->
+    <section class="page-hero">
+      <div class="orb orb--1" aria-hidden="true"></div>
+      <div class="orb orb--2" aria-hidden="true"></div>
+      <div class="container page-hero__inner">
+        <p class="kicker reveal">CONTACTO</p>
+        <h1 class="reveal">Hablemos de tu <em>proyecto</em></h1>
+        <p class="reveal">Estamos listos para convertir tu idea en realidad, con dominio y hosting gratuito incluido.</p>
+      </div>
     </section>
 
-    <!-- ========== CONTACTO PRINCIPAL ========== -->
-    <section class="section-padding">
-        <div class="container">
-            <div class="contact-wrapper">
-                <!-- Formulario -->
-                <div class="contact-form fade-in">
-                    <h2 style="margin-bottom:1.5rem;">Envíanos un Mensaje</h2>
-                    <p style="margin-bottom:2rem;color:var(--medium-gray);">
-                        Completá el formulario y te respondemos en menos de 24 horas con un presupuesto personalizado.
-                    </p>
-                    <form action="https://formsubmit.co/rodri.peralta19@gmail.com" method="POST">
-                        <input type="hidden" name="_subject" value="Nuevo mensaje desde Agencia RapidWeb">
-                        <input type="hidden" name="_captcha" value="false">
-                        <input type="hidden" name="_template" value="table">
-                        <input type="hidden" name="_next" value="gracias.html">
+    <!-- ============ FORMULARIO + DATOS ============ -->
+    <section class="section" id="formulario">
+      <div class="container contact-grid">
+        <div class="form-card reveal">
+          <h2>Envianos un mensaje</h2>
+          <p>Completá el formulario y te respondemos en menos de 24 horas con un presupuesto personalizado.</p>
 
-                        <div class="form-group">
-                            <label for="name">Nombre Completo *</label>
-                            <input type="text" id="name" name="name" required placeholder="Tu nombre">
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email *</label>
-                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Teléfono / WhatsApp</label>
-                            <input type="tel" id="phone" name="phone" placeholder="+54 9 2604 66 08 76">
-                        </div>
-                        <div class="form-group">
-                            <label for="service">Tipo de Servicio</label>
-                            <select id="service" name="service" style="width:100%;padding:0.875rem;border:2px solid #e9ecef;border-radius:8px;font-family:inherit;font-size:1rem;">
-                                <option value="">Selecciona un servicio</option>
-                                <option value="sitio-web">Sitio Web Profesional</option>
-                                <option value="ecommerce">E-commerce</option>
-                                <option value="app-movil">Aplicación Móvil</option>
-                                <option value="sistema">Sistema a Medida</option>
-                                <option value="google-maps">Google Maps / SEO Local</option>
-                                <option value="mantenimiento">Mantenimiento y Soporte</option>
-                                <option value="rediseno">Rediseño Web</option>
-                                <option value="otro">Otro</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Contanos sobre tu proyecto *</label>
-                            <textarea id="message" name="message" required placeholder="Describí tu proyecto, objetivos, plazos y cualquier detalle importante..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" style="width:100%;font-size:1.125rem;">
-                            Enviar Mensaje 📩
-                        </button>
-                        <p style="font-size:0.875rem;color:var(--light-gray);margin-top:1rem;text-align:center;">
-                            Al enviar este formulario aceptás nuestra <a href="privacidad.html" style="color:var(--primary-blue);">Política de Privacidad</a>
-                        </p>
-                    </form>
-                </div>
+          <form action="https://formsubmit.co/rodri.peralta19@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde Agencia RapidWeb" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value="https://rapiwebagencia.com.ar/gracias.html" />
+            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
-                <!-- Info de contacto -->
-                <div class="contact-info">
-                    <div class="fade-in">
-                        <h2 style="margin-bottom:1.5rem;">Información de Contacto</h2>
-                        <p style="margin-bottom:2rem;color:var(--medium-gray);">
-                            También podés contactarnos directamente. ¡Respondemos rápido!
-                        </p>
-                    </div>
-                    <div class="info-card fade-in">
-                        <div class="info-icon">📱</div>
-                        <div class="info-content">
-                            <h3>WhatsApp</h3>
-                            <p><a href="https://wa.me/5492604660876?text=Hola!%20Quiero%20consultar%20por%20un%20proyecto" target="_blank" rel="noopener" style="color:var(--primary-blue);font-weight:600;">+54 9 2604 66 08 76</a></p>
-                            <p style="font-size:0.875rem;margin-top:0.5rem;">Respuesta inmediata en horario laboral</p>
-                        </div>
-                    </div>
-                    <div class="info-card fade-in">
-                        <div class="info-icon">✉️</div>
-                        <div class="info-content">
-                            <h3>Email</h3>
-                            <p><a href="mailto:rodri.peralta19@gmail.com" style="color:var(--primary-blue);font-weight:600;">rodri.peralta19@gmail.com</a></p>
-                            <p style="font-size:0.875rem;margin-top:0.5rem;">Respuesta en menos de 24 horas</p>
-                        </div>
-                    </div>
-                    <div class="info-card fade-in">
-                        <div class="info-icon">📍</div>
-                        <div class="info-content">
-                            <h3>Ubicación</h3>
-                            <p style="font-weight:600;">Eugenio Clemón 2864</p>
-                            <p>San Rafael, Mendoza, CP 5600</p>
-                            <p>Argentina</p>
-                            <p style="font-size:0.875rem;margin-top:0.5rem;">Trabajamos 100% remoto con clientes de toda Latinoamérica</p>
-                        </div>
-                    </div>
-                    <div class="info-card fade-in">
-                        <div class="info-icon">🕐</div>
-                        <div class="info-content">
-                            <h3>Horarios de Atención</h3>
-                            <p>Lunes a Sábado: 8:00 - 22:00</p>
-                            
-                            <p style="font-size:0.875rem;margin-top:0.5rem;color:var(--light-gray);">Domingos y feriados cerrado</p>
-                        </div>
-                    </div>
-                    <div class="fade-in" style="margin-top:2rem;">
-                        <h3 style="margin-bottom:1rem;">Contacto Directo</h3>
-                        <div style="display:flex;gap:1rem;">
-                            <a href="https://wa.me/5492604660876" class="btn btn-primary" style="flex:1;text-align:center;" target="_blank" rel="noopener">WhatsApp</a>
-                            <a href="https://www.instagram.com/agenciarapiweb?igsh=NmxvbHIxY3RncGt0" class="btn btn-outline" style="flex:1;text-align:center;" target="_blank" rel="noopener">Instagram</a>
-                        </div>
-                    </div>
-                </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nombre completo *</label>
+                <input type="text" id="name" name="name" required placeholder="Tu nombre" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required placeholder="tu@email.com" />
+              </div>
             </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Teléfono / WhatsApp</label>
+                <input type="tel" id="phone" name="phone" placeholder="+54 9 2604 66 08 76" />
+              </div>
+              <div class="form-group">
+                <label for="service">Tipo de servicio</label>
+                <select id="service" name="service">
+                  <option value="">Seleccioná un servicio</option>
+                  <option value="sitio-web">Sitio Web Profesional</option>
+                  <option value="landing">Landing Page Express</option>
+                  <option value="ecommerce">E-commerce</option>
+                  <option value="app-movil">Aplicación Móvil</option>
+                  <option value="sistema">Sistema a Medida</option>
+                  <option value="google-maps">Google Maps / SEO Local</option>
+                  <option value="mantenimiento">Mantenimiento y Soporte</option>
+                  <option value="rediseno">Rediseño Web</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Contanos sobre tu proyecto *</label>
+              <textarea id="message" name="message" required placeholder="Describí tu proyecto, objetivos, plazos y cualquier detalle importante..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full btn--lg">
+              Enviar mensaje
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+            <p class="form-note">
+              Al enviar este formulario aceptás nuestra <a href="privacidad.html">Política de Privacidad</a>.
+            </p>
+          </form>
         </div>
+
+        <aside class="contact-side">
+          <a class="contact-tile reveal" href="https://wa.me/5492604660876?text=Hola!%20Quiero%20consultar%20por%20un%20proyecto%20web" target="_blank" rel="noopener">
+            <span class="contact-tile__ico">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>
+            </span>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>+54 9 2604 66 08 76 · Respuesta inmediata en horario laboral</span>
+            </div>
+          </a>
+
+          <a class="contact-tile reveal" href="mailto:rodri.peralta19@gmail.com">
+            <span class="contact-tile__ico">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </span>
+            <div>
+              <strong>Email</strong>
+              <span>rodri.peralta19@gmail.com · Respuesta en menos de 24 horas</span>
+            </div>
+          </a>
+
+          <a class="contact-tile reveal" href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107048.04725648705!2d-68.40744644999999!3d-34.617567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9679a81bab56999f%3A0x3a68f910e7ea4d54!2sSan%20Rafael%2C%20Mendoza!5e0!3m2!1ses!2sar!4v1234567890123!5m2!1ses!2sar" target="_blank" rel="noopener">
+            <span class="contact-tile__ico">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </span>
+            <div>
+              <strong>Ubicación</strong>
+              <span>Eugenio Clemón 2864, San Rafael, Mendoza, CP 5600, Argentina</span>
+            </div>
+          </a>
+
+          <a class="contact-tile reveal" href="https://www.instagram.com/agenciarapiweb" target="_blank" rel="noopener">
+            <span class="contact-tile__ico">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <div>
+              <strong>Instagram</strong>
+              <span>@agenciarapiweb · Novedades y proyectos</span>
+            </div>
+          </a>
+
+          <div class="contact-tile reveal">
+            <span class="contact-tile__ico">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <div>
+              <strong>Horarios de atención</strong>
+              <span>Lunes a Sábado: 8:00 - 22:00 hs · Domingos y feriados cerrado</span>
+            </div>
+          </div>
+
+          <div class="map-frame reveal">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107048.04725648705!2d-68.40744644999999!3d-34.617567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9679a81bab56999f%3A0x3a68f910e7ea4d54!2sSan%20Rafael%2C%20Mendoza!5e0!3m2!1ses!2sar!4v1234567890123!5m2!1ses!2sar"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación de Agencia RapidWeb en San Rafael, Mendoza"
+              style="height: 260px;">
+            </iframe>
+          </div>
+        </aside>
+      </div>
     </section>
 
-    <!-- ========== MAPA ========== -->
-    <section class="section-padding" style="background:var(--bg-light);">
-        <div class="container">
-            <div class="section-title fade-in">
-                <h2>Nuestra Ubicación</h2>
-                <p class="section-subtitle">San Rafael, Mendoza, Argentina</p>
-            </div>
-            <div class="map-container fade-in" style="max-width:1000px;margin:0 auto;">
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107048.04725648705!2d-68.40744644999999!3d-34.617567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9679a81bab56999f%3A0x3a68f910e7ea4d54!2sSan%20Rafael%2C%20Mendoza!5e0!3m2!1ses!2sar!4v1234567890123!5m2!1ses!2sar"
-                    allowfullscreen=""
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade">
-                </iframe>
-            </div>
+    <!-- ============ PREGUNTAS FRECUENTES ============ -->
+    <section class="section section--alt" id="preguntas">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker reveal">PREGUNTAS FRECUENTES</p>
+          <h2 class="section__title reveal">Respuestas a las dudas más comunes</h2>
         </div>
+
+        <div class="faq">
+          <details class="reveal" open>
+            <summary>¿Incluyen dominio y hosting?</summary>
+            <p>Sí, todos nuestros servicios incluyen dominio y hosting gratuito e ilimitado. No tenés que pagar nada extra por eso.</p>
+          </details>
+
+          <details class="reveal">
+            <summary>¿Cuánto tarda el desarrollo?</summary>
+            <p>Los sitios web estándar los entregamos en 1 día (24 horas). Proyectos más complejos, como un e-commerce, pueden tomar entre 2 y 3 días. Te damos un plazo exacto al cotizar.</p>
+          </details>
+
+          <details class="reveal">
+            <summary>¿Cómo se calcula el presupuesto?</summary>
+            <p>Cada proyecto se cotiza según su alcance y funcionalidades. Te damos un presupuesto personalizado, claro y sin compromiso.</p>
+          </details>
+
+          <details class="reveal">
+            <summary>¿Trabajan con clientes de toda Argentina?</summary>
+            <p>¡Sí! Aunque estamos en San Rafael, Mendoza, trabajamos 100% remoto con clientes de todo el país y Latinoamérica. Toda la comunicación es por WhatsApp, email y videollamadas.</p>
+          </details>
+
+          <details class="reveal">
+            <summary>¿Cómo es la forma de pago?</summary>
+            <p>Aceptamos transferencia bancaria, MercadoPago y PayPal. Generalmente 50% al inicio y 50% al finalizar. Para proyectos grandes podemos acordar cuotas.</p>
+          </details>
+        </div>
+      </div>
     </section>
 
-    <!-- ========== FAQ ========== -->
-    <section class="section-padding" style="background:white;">
-        <div class="container-small">
-            <div class="section-title fade-in">
-                <h2>Preguntas Frecuentes</h2>
-                <p class="section-subtitle">Respuestas a las dudas más comunes</p>
-            </div>
-            <div style="max-width:800px;margin:0 auto;">
-                <div class="benefit-card fade-in" style="text-align:left;margin-bottom:1.5rem;">
-                    <h3 style="color:var(--primary-blue);margin-bottom:0.75rem;">¿Incluyen dominio y hosting?</h3>
-                    <p>Sí, todos nuestros servicios incluyen <strong>dominio y hosting gratuito e ilimitado</strong>. No tenés que pagar nada extra por eso.</p>
-                </div>
-                <div class="benefit-card fade-in" style="text-align:left;margin-bottom:1.5rem;">
-                    <h3 style="color:var(--primary-blue);margin-bottom:0.75rem;">¿Cuánto tarda el desarrollo?</h3>
-                    <p>Los sitios web estándar los entregamos en 1 día (24 horas). Proyectos más complejos como e-commerce pueden tomar 2-3 días. Te damos un plazo exacto al cotizar.</p>
-                </div>
-                <div class="benefit-card fade-in" style="text-align:left;margin-bottom:1.5rem;">
-                    <h3 style="color:var(--primary-blue);margin-bottom:0.75rem;">¿Cuál es el costo mínimo?</h3>
-                    <p>Los sitios web comienzan desde USD 350 con dominio y hosting gratuito. Cada proyecto es único y te damos presupuesto personalizado sin compromiso.</p>
-                </div>
-                <div class="benefit-card fade-in" style="text-align:left;margin-bottom:1.5rem;">
-                    <h3 style="color:var(--primary-blue);margin-bottom:0.75rem;">¿Trabajan con clientes de toda Argentina?</h3>
-                    <p>¡Sí! Aunque estamos en Mendoza, trabajamos 100% remoto con clientes de todo el país y Latinoamérica. Toda la comunicación es por WhatsApp, email y videollamadas.</p>
-                </div>
-                <div class="benefit-card fade-in" style="text-align:left;margin-bottom:1.5rem;">
-                    <h3 style="color:var(--primary-blue);margin-bottom:0.75rem;">¿Cómo es la forma de pago?</h3>
-                    <p>Aceptamos transferencia bancaria, MercadoPago y PayPal. Generalmente 50% al inicio y 50% al finalizar. Para proyectos grandes podemos acordar cuotas.</p>
-                </div>
-            </div>
+    <!-- ============ CTA ============ -->
+    <section class="cta-band">
+      <div class="orb orb--1" aria-hidden="true"></div>
+      <div class="orb orb--2" aria-hidden="true"></div>
+      <div class="container cta-band__inner">
+        <p class="kicker reveal">¿LISTO PARA EMPEZAR?</p>
+        <h2 class="reveal">Contactanos hoy y obtené tu presupuesto gratis</h2>
+        <p class="reveal">Te respondemos en menos de 24 horas con una propuesta personalizada para tu proyecto.</p>
+        <div class="cta-band__actions reveal">
+          <a href="https://wa.me/5492604660876?text=Hola!%20Quiero%20consultar%20por%20un%20proyecto%20web" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Hablar por WhatsApp</a>
+          <a href="services.html" class="btn btn--ghost btn--lg">Ver servicios</a>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- ========== CTA ========== -->
-    <section class="cta-section">
-        <div class="container">
-            <div class="fade-in">
-                <h2>¿Listo para empezar?</h2>
-                <p>Contactanos hoy y obtené tu presupuesto personalizado en menos de 24 horas</p>
-                <a href="https://wa.me/5492604660876?text=Hola!%20Quiero%20consultar%20por%20un%20proyecto" class="btn btn-white btn-large" target="_blank" rel="noopener">Hablar por WhatsApp</a>
-            </div>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand">
+          <span class="brand__mark">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 2L6 18H16L14 30L26 14H16L18 2Z" fill="#fff"/></svg>
+          </span>
+          <span class="brand__text">
+            <strong>Agencia RapidWeb</strong>
+            <small>Desarrollo web &amp; IA</small>
+          </span>
+        </a>
+        <p>Desarrollo rápido de sitios web, apps móviles y sistemas con IA. Dominio y hosting gratuito e ilimitado incluido.</p>
+        <div class="footer__social">
+          <a href="https://wa.me/5492604660876" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/agenciarapiweb" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="mailto:rodri.peralta19@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
         </div>
-    </section>
+      </div>
 
-    <!-- ========== FOOTER ========== -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Agencia RapidWeb</h3>
-                    <p>Desarrollo rápido de sitios web, apps móviles y sistemas con IA. Dominio y hosting gratuito e ilimitado incluido.</p>
-                    <p style="margin-top:1rem;"><strong>📍 Eugenio Clemón 2864, San Rafael, Mendoza, CP 5600, Argentina</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h3>Enlaces Rápidos</h3>
-                    <div class="footer-links">
-                        <a href="index.html">Inicio</a>
-                        <a href="about.html">Sobre Nosotros</a>
-                        <a href="services.html">Servicios</a>
-                        <a href="portfolio.html">Portafolio</a>
-                        <a href="contact.html">Contacto</a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h3>Servicios</h3>
-                    <div class="footer-links">
-                        <a href="services.html#sitios-web">Sitios Web</a>
-                        <a href="services.html#apps-moviles">Apps Móviles</a>
-                        <a href="services.html#sistemas">Sistemas a Medida</a>
-                        <a href="services.html#google-maps">Google Maps</a>
-                        <a href="services.html#mantenimiento">Mantenimiento</a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h3>Contacto</h3>
-                    <div class="footer-links">
-                        <a href="mailto:rodri.peralta19@gmail.com">rodri.peralta19@gmail.com</a>
-                        <a href="https://wa.me/5492604660876">WhatsApp: +54 9 2604 66 08 76</a>
-                        <a href="https://www.instagram.com/agenciarapiweb?igsh=NmxvbHIxY3RncGt0" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:0.4rem;">
-                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-                            Instagram: @agenciarapiweb
-                        </a>
-                        <div style="margin-top:0.75rem;">
-                            <p style="font-weight:700;color:rgba(255,255,255,0.95);margin-bottom:0.25rem;font-size:0.95rem;">Horarios de Atención</p>
-                            <p style="margin:0;">Lunes a Sábado: 8:00 - 22:00 hs</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Agencia RapidWeb. Todos los derechos reservados.</p>
-                <p>Desarrollo rápido con IA • San Rafael, Mendoza, Argentina</p>
-                <div style="display:flex;justify-content:center;gap:1rem;margin-top:0.5rem;flex-wrap:wrap;">
-                    <a href="privacidad.html" style="color:rgba(255,255,255,0.7);font-size:0.875rem;">Política de Privacidad</a>
-                    <a href="terminos.html" style="color:rgba(255,255,255,0.7);font-size:0.875rem;">Términos y Condiciones</a>
-                </div>
-            </div>
+      <div>
+        <h4>Navegación</h4>
+        <div class="footer__links">
+          <a href="index.html">Inicio</a>
+          <a href="about.html">Nosotros</a>
+          <a href="services.html">Servicios</a>
+          <a href="portfolio.html">Portafolio</a>
+          <a href="contact.html">Contacto</a>
         </div>
-    </footer>
+      </div>
 
+      <div>
+        <h4>Servicios</h4>
+        <div class="footer__links">
+          <a href="services.html#sitios-web">Sitios Web</a>
+          <a href="services.html#ecommerce">E-commerce</a>
+          <a href="services.html#apps">Apps Móviles</a>
+          <a href="services.html#sistemas">Sistemas a Medida</a>
+          <a href="services.html#google-maps">Google Maps</a>
+          <a href="services.html#mantenimiento">Mantenimiento</a>
+        </div>
+      </div>
 
-    <!-- ========== WHATSAPP FLOTANTE ========== -->
-    <a href="https://wa.me/5492604660876?text=Hola!%20Quiero%20consultar%20por%20un%20proyecto%20web"
-       class="whatsapp-float"
-       target="_blank"
-       rel="noopener"
-       aria-label="Contactar por WhatsApp">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.852L.057 23.704a.75.75 0 00.92.92l5.849-1.47A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.716 9.716 0 01-4.976-1.366l-.356-.212-3.693.927.945-3.595-.232-.368A9.718 9.718 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/>
-        </svg>
-        <span class="whatsapp-float__tooltip">¡Escribinos!</span>
-    </a>
+      <div class="footer__contact-col">
+        <h4>Contacto</h4>
+        <div class="footer__contact">
+          <span>Eugenio Clemón 2864, San Rafael, Mendoza, CP 5600, Argentina</span>
+          <a href="mailto:rodri.peralta19@gmail.com">rodri.peralta19@gmail.com</a>
+          <a href="https://wa.me/5492604660876" target="_blank" rel="noopener">WhatsApp: +54 9 2604 66 08 76</a>
+          <a href="https://www.instagram.com/agenciarapiweb" target="_blank" rel="noopener">Instagram: @agenciarapiweb</a>
+          <span>Lunes a Sábado: 8:00 - 22:00 hs</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Agencia RapidWeb. Todos los derechos reservados.</p>
+      <p><a href="privacidad.html">Política de Privacidad</a> · <a href="terminos.html">Términos y Condiciones</a></p>
+    </div>
+  </footer>
 
-    <script src="script.js"></script>
+  <a href="https://wa.me/5492604660876?text=Hola!%20Quiero%20consultar%20por%20un%20proyecto%20web" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.24 8.24 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+    <span>¿Hablamos?</span>
+  </a>
+
+  <a href="#contenido" class="to-top" id="toTop" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var service = params.get("servicio");
+      if (!service) return;
+      var select = document.getElementById("service");
+      if (!select) return;
+      var match = Array.prototype.slice.call(select.options).some(function (o) { return o.value === service; });
+      if (match) select.value = service;
+    })();
+  </script>
 </body>
 </html>

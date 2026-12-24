@@ -1,169 +1,149 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Gracias por contactarnos. Te responderemos pronto - Agencia RapidWeb">
-    <title>¡Gracias! | Agencia RapidWeb</title>
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Auto-redirect después de 10 segundos -->
-    <script>
-        setTimeout(function() {
-            window.location.href = 'index.html';
-        }, 10000);
-    </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡Gracias! | Agencia RapidWeb</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#050914" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232f7bff'/%3E%3Cpath d='M36 12 20 36h12l-4 16 20-26H36l4-14z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  <script>
+    setTimeout(function () { window.location.href = "index.html"; }, 10000);
+  </script>
 </head>
 <body>
+  <!-- ============ HEADER ============ -->
+  <header class="header is-scrolled" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Agencia RapidWeb, inicio">
+        <span class="brand__mark">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 2L6 18H16L14 30L26 14H16L18 2Z" fill="#fff"/></svg>
+        </span>
+        <span class="brand__text">
+          <strong>Agencia RapidWeb</strong>
+          <small>Desarrollo web &amp; IA</small>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav__link">Inicio</a>
+        <a href="about.html" class="nav__link">Nosotros</a>
+        <a href="services.html" class="nav__link">Servicios</a>
+        <a href="portfolio.html" class="nav__link">Portafolio</a>
+        <a href="contact.html" class="nav__link">Contacto</a>
+        <a href="contact.html" class="btn btn--primary btn--sm nav__cta">Cotizar proyecto gratis</a>
+      </nav>
+      <a href="contact.html" class="btn btn--primary btn--sm header__cta">Cotizar gratis</a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-    <!-- ========== HEADER ========== -->
-    <header class="header">
-        <div class="container">
-                        <a href="index.html" class="logo">
-                <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M18 2L6 18H16L14 30L26 14H16L18 2Z" fill="url(#gradient)" stroke="url(#gradient)" stroke-width="2" stroke-linejoin="round"/>
-                    <defs>
-                        <linearGradient id="gradient" x1="6" y1="2" x2="26" y2="30" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#0066FF"/>
-                            <stop offset="1" stop-color="#00A3FF"/>
-                        </linearGradient>
-                    </defs>
-                </svg>
-                <span>Agencia <span class="logo-text">RapidWeb</span></span>
-            </a>
-
-            <nav class="nav-menu">
-                <a href="index.html">Inicio</a>
-                <a href="about.html">Sobre Nosotros</a>
-                <a href="services.html">Servicios</a>
-                <a href="portfolio.html">Portafolio</a>
-                <a href="contact.html">Contacto</a>
-                <div class="nav-cta">
-                    <a href="contact.html" class="btn btn-primary">Cotizar Proyecto Gratis</a>
-                </div>
-            </nav>
-
-            <button class="mobile-menu-toggle" aria-label="Abrir menú">☰</button>
+  <main>
+    <section class="thanks">
+      <div class="orb orb--1" style="left: 50%; top: 10%; transform: translateX(-50%); width: 480px; height: 340px; opacity: .35;" aria-hidden="true"></div>
+      <div class="orb orb--2" aria-hidden="true"></div>
+      <div class="container thanks__inner">
+        <div class="thanks__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>
         </div>
-    </header>
-
-    <!-- ========== MENSAJE DE GRACIAS ========== -->
-    <section style="min-height: 80vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0066FF 0%, #00A3FF 100%); color: white; text-align: center; padding: 4rem 2rem;">
-        <div class="container-small fade-in">
-            <div style="font-size: 5rem; margin-bottom: 1rem;">✅</div>
-            <h1 style="color: white; font-size: 3rem; margin-bottom: 1rem;">¡Mensaje Enviado!</h1>
-            <p style="font-size: 1.5rem; margin-bottom: 2rem; color: rgba(255,255,255,0.95);">
-                Gracias por contactarnos
-            </p>
-            <p style="font-size: 1.125rem; max-width: 600px; margin: 0 auto 2rem; color: rgba(255,255,255,0.9);">
-                Recibimos tu mensaje correctamente. Nuestro equipo lo revisará y te responderemos en menos de 24 horas con un presupuesto personalizado para tu proyecto.
-            </p>
-
-            <div style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border-radius: 12px; padding: 2rem; margin: 2rem auto; max-width: 500px;">
-                <h3 style="color: white; margin-bottom: 1rem;">¿Querés una respuesta más rápida?</h3>
-                <p style="margin-bottom: 1.5rem; color: rgba(255,255,255,0.9);">
-                    También podés contactarnos directamente por WhatsApp
-                </p>
-                <a href="https://wa.me/549XXXXXXXXX?text=Hola!%20Acabo%20de%20enviar%20el%20formulario%20de%20contacto"
-                   class="btn btn-white btn-large"
-                   target="_blank"
-                   rel="noopener"
-                   style="display: inline-block; margin-bottom: 1rem;">
-                    📱 Hablar por WhatsApp
-                </a>
-            </div>
-
-            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.2);">
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem;">
-                    Serás redirigido a la página de inicio en <span id="countdown">10</span> segundos...
-                </p>
-                <p style="margin-top: 1rem;">
-                    <a href="index.html" style="color: white; text-decoration: underline;">o haz click aquí para volver ahora</a>
-                </p>
-            </div>
+        <p class="kicker" style="display: inline-block;">MENSAJE ENVIADO</p>
+        <h1>¡Gracias por contactarnos!</h1>
+        <p>Recibimos tu mensaje correctamente. Lo vamos a revisar y te respondemos en menos de 24 horas con un presupuesto personalizado para tu proyecto.</p>
+        <div class="thanks__actions">
+          <a href="https://wa.me/5492604660876?text=Hola!%20Acabo%20de%20enviar%20el%20formulario%20de%20contacto" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>
+            Hablar por WhatsApp
+          </a>
+          <a href="index.html" class="btn btn--ghost btn--lg">Volver al inicio</a>
         </div>
+        <p class="thanks__redirect">
+          ¿Querés una respuesta más rápida? Escribinos por WhatsApp.
+          Serás redirigido al inicio en <strong id="countdown">10</strong> segundos o <a href="index.html">hacé clic acá</a>.
+        </p>
+      </div>
     </section>
+  </main>
 
-    <!-- ========== FOOTER ========== -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Agencia RapidWeb</h3>
-                    <p>Desarrollo rápido de sitios web, apps móviles y sistemas con IA. Dominio y hosting gratuito e ilimitado incluido.</p>
-                    <p style="margin-top:1rem;"><strong>📍 Eugenio Clemón 2864, San Rafael, Mendoza, CP 5600, Argentina</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h3>Enlaces Rápidos</h3>
-                    <div class="footer-links">
-                        <a href="index.html">Inicio</a>
-                        <a href="about.html">Sobre Nosotros</a>
-                        <a href="services.html">Servicios</a>
-                        <a href="portfolio.html">Portafolio</a>
-                        <a href="contact.html">Contacto</a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h3>Servicios</h3>
-                    <div class="footer-links">
-                        <a href="services.html#sitios-web">Sitios Web</a>
-                        <a href="services.html#apps-moviles">Apps Móviles</a>
-                        <a href="services.html#sistemas">Sistemas a Medida</a>
-                        <a href="services.html#google-maps">Google Maps</a>
-                        <a href="services.html#mantenimiento">Mantenimiento</a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h3>Contacto</h3>
-                    <div class="footer-links">
-                        <a href="mailto:rodri.peralta19@gmail.com">rodri.peralta19@gmail.com</a>
-                        <a href="https://wa.me/5492604660876">WhatsApp: +54 9 2604 66 08 76</a>
-                        <a href="https://www.instagram.com/agenciarapiweb?igsh=NmxvbHIxY3RncGt0" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:0.4rem;">
-                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-                            Instagram: @agenciarapiweb
-                        </a>
-                        <div style="margin-top:0.75rem;">
-                            <p style="font-weight:700;color:rgba(255,255,255,0.95);margin-bottom:0.25rem;font-size:0.95rem;">Horarios de Atención</p>
-                            <p style="margin:0;">Lunes a Sábado: 8:00 - 22:00 hs</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Agencia RapidWeb. Todos los derechos reservados.</p>
-                <p>Desarrollo rápido con IA • San Rafael, Mendoza, Argentina</p>
-                <div style="display:flex;justify-content:center;gap:1rem;margin-top:0.5rem;flex-wrap:wrap;">
-                    <a href="privacidad.html" style="color:rgba(255,255,255,0.7);font-size:0.875rem;">Política de Privacidad</a>
-                    <a href="terminos.html" style="color:rgba(255,255,255,0.7);font-size:0.875rem;">Términos y Condiciones</a>
-                </div>
-            </div>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand">
+          <span class="brand__mark">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 2L6 18H16L14 30L26 14H16L18 2Z" fill="#fff"/></svg>
+          </span>
+          <span class="brand__text">
+            <strong>Agencia RapidWeb</strong>
+            <small>Desarrollo web &amp; IA</small>
+          </span>
+        </a>
+        <p>Desarrollo rápido de sitios web, apps móviles y sistemas con IA. Dominio y hosting gratuito e ilimitado incluido.</p>
+        <div class="footer__social">
+          <a href="https://wa.me/5492604660876" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/agenciarapiweb" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="mailto:rodri.peralta19@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
         </div>
-    </footer>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <div class="footer__links">
+          <a href="index.html">Inicio</a>
+          <a href="about.html">Nosotros</a>
+          <a href="services.html">Servicios</a>
+          <a href="portfolio.html">Portafolio</a>
+          <a href="contact.html">Contacto</a>
+        </div>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <div class="footer__links">
+          <a href="services.html#sitios-web">Sitios Web</a>
+          <a href="services.html#ecommerce">E-commerce</a>
+          <a href="services.html#apps">Apps Móviles</a>
+          <a href="services.html#sistemas">Sistemas a Medida</a>
+          <a href="services.html#google-maps">Google Maps</a>
+          <a href="services.html#mantenimiento">Mantenimiento</a>
+        </div>
+      </div>
+      <div class="footer__contact-col">
+        <h4>Contacto</h4>
+        <div class="footer__contact">
+          <span>Eugenio Clemón 2864, San Rafael, Mendoza, CP 5600, Argentina</span>
+          <a href="mailto:rodri.peralta19@gmail.com">rodri.peralta19@gmail.com</a>
+          <a href="https://wa.me/5492604660876" target="_blank" rel="noopener">WhatsApp: +54 9 2604 66 08 76</a>
+          <a href="https://www.instagram.com/agenciarapiweb" target="_blank" rel="noopener">Instagram: @agenciarapiweb</a>
+          <span>Lunes a Sábado: 8:00 - 22:00 hs</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Agencia RapidWeb. Todos los derechos reservados.</p>
+      <p><a href="privacidad.html">Política de Privacidad</a> · <a href="terminos.html">Términos y Condiciones</a></p>
+    </div>
+  </footer>
 
-    <!-- Scripts -->
-    <script src="script.js"></script>
-    <script>
-        // Countdown timer
-        let seconds = 10;
-        const countdownEl = document.getElementById('countdown');
-
-        setInterval(function() {
-            seconds--;
-            if (countdownEl && seconds >= 0) {
-                countdownEl.textContent = seconds;
-            }
-        }, 1000);
-    </script>
-
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      var seconds = 10;
+      var el = document.getElementById("countdown");
+      setInterval(function () {
+        seconds--;
+        if (el && seconds >= 0) el.textContent = seconds;
+      }, 1000);
+    })();
+  </script>
 </body>
 </html>
