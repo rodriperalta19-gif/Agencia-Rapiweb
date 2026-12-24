@@ -15,6 +15,17 @@
   <script>
     setTimeout(function () { window.location.href = "index.html"; }, 10000);
   </script>
+  <!-- Google Analytics: mide las visitas al sitio.
+       Para activarlo: reemplazar las DOS veces G-XXXXXXXXXX por el ID de RapiWeb y quitar el comentario de este bloque. -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
 </head>
 <body>
   <!-- ============ HEADER ============ -->
@@ -131,6 +142,7 @@
     <div class="container footer__bottom">
       <p>© <span id="year">2026</span> Agencia RapiWeb. Todos los derechos reservados.</p>
       <p><a href="privacidad.html">Política de Privacidad</a> · <a href="terminos.html">Términos y Condiciones</a></p>
+      <p class="footer__cookies">Usamos cookies para medir las visitas al sitio.</p>
     </div>
   </footer>
 
