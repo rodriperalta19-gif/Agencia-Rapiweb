@@ -1,4 +1,4 @@
-/* Agencia RapidWeb · script principal */
+/* Agencia RapiWeb · script principal */
 (function () {
   "use strict";
 
